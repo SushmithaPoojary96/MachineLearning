@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Restaurant Reservation Prediction</title>
+</head>
+
+<body>
+
+<h1>Restaurant Reservation Prediction</h1>
+
+<form action="/predict" method="POST">
+
+    <label>Day of Week</label>
+    <select name="day_of_week">
+        <option>Monday</option>
+        <option>Tuesday</option>
+        <option>Wednesday</option>
+        <option>Thursday</option>
+        <option>Friday</option>
+        <option>Saturday</option>
+        <option>Sunday</option>
+    </select>
+
+    <br><br>
+
+    <label>Meal Time</label>
+    <select name="meal_time">
+        <option>Breakfast</option>
+        <option>Lunch</option>
+        <option>Evening</option>
+        <option>Dinner</option>
+    </select>
+
+    <br><br>
+
+    <label>Weather</label>
+    <select name="weather">
+        <option>Sunny</option>
+        <option>Cloudy</option>
+        <option>Rainy</option>
+    </select>
+
+    <br><br>
+
+    <label>Customer Type</label>
+    <select name="customer_type">
+        <option>New</option>
+        <option>Regular</option>
+        <option>Member</option>
+    </select>
+
+    <br><br>
+
+    <label>Previous Reservations</label>
+    <input type="number" name="previous_reservations" required>
+
+    <br><br>
+
+    <label>Discount</label>
+    <input type="number" name="discount" required>
+
+    <br><br>
+
+    <button type="submit">Predict</button>
+
+</form>
+
+</body>
+
+</html>

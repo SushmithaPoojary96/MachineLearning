@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Recommendation</title>
+</head>
+<body>
+
+<h2>Course Recommendation System</h2>
+
+<form method="POST">
+
+    <label>Interest:</label>
+    <select name="interest">
+        <option value="0">AI</option>
+        <option value="1">Web</option>
+        <option value="2">Data</option>
+    </select>
+    <br><br>
+
+    <label>Previous Performance:</label>
+    <select name="performance">
+        <option value="0">Low</option>
+        <option value="1">Medium</option>
+        <option value="2">High</option>
+    </select>
+    <br><br>
+
+    <label>Programming Skill:</label>
+    <select name="skill">
+        <option value="0">Beginner</option>
+        <option value="1">Intermediate</option>
+        <option value="2">Advanced</option>
+    </select>
+    <br><br>
+
+    <input type="submit" value="Recommend Course">
+
+</form>
+
+{% if course %}
+    <h3>Recommended Course: {{ course }}</h3>
+{% endif %}
+
+</body>
+</html>

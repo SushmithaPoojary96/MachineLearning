@@ -1,0 +1,21 @@
+﻿Age,Gender,Weight,Height,FitnessGoal,WorkoutDays,DietPreference,MedicalCondition,MembershipPlan
+20,Male,60,170,Weight Gain,3,Vegetarian,None,Muscle Gain
+22,Female,55,160,Weight Loss,5,Vegan,None,Weight Loss
+25,Male,75,175,Muscle Gain,6,High Protein,None,Muscle Gain
+28,Female,68,165,Weight Loss,4,Vegetarian,Diabetes,Weight Loss
+30,Male,82,178,Body Building,6,High Protein,None,Body Building
+35,Female,62,162,General Fitness,3,Vegan,None,General Fitness
+40,Male,90,180,Weight Loss,5,Keto,BP,Weight Loss
+26,Female,58,158,Muscle Gain,5,High Protein,None,Muscle Gain
+24,Male,72,174,General Fitness,4,Vegetarian,None,General Fitness
+32,Female,70,168,Body Building,6,High Protein,None,Body Building
+29,Male,78,176,Weight Gain,5,Keto,None,Muscle Gain
+31,Female,64,164,General Fitness,3,Vegetarian,Thyroid,General Fitness
+27,Male,85,182,Body Building,6,High Protein,None,Body Building
+23,Female,52,155,Weight Loss,5,Vegan,None,Weight Loss
+38,Male,88,179,General Fitness,4,Keto,BP,General Fitness
+34,Female,66,167,Muscle Gain,5,High Protein,None,Muscle Gain
+21,Male,58,169,Weight Gain,4,Vegetarian,None,Muscle Gain
+36,Female,74,170,Weight Loss,5,Keto,Diabetes,Weight Loss
+42,Male,92,183,Body Building,6,High Protein,None,Body Building
+33,Female,61,163,General Fitness,4,Vegan,None,General Fitness

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Gym Membership Recommendation</title>
+
+</head>
+
+<body>
+
+    <center>
+
+        <h1>Gym Membership Recommendation System</h1>
+
+        <form action="/predict" method="POST">
+
+            <table cellpadding="10">
+
+                <tr>
+
+                    <td>Age</td>
+
+                    <td>
+                        <input type="number" name="age" required>
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Gender</td>
+
+                    <td>
+
+                        <select name="gender">
+
+                            <option>Male</option>
+
+                            <option>Female</option>
+
+                        </select>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Weight (kg)</td>
+
+                    <td>
+
+                        <input type="number" name="weight" required>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Height (cm)</td>
+
+                    <td>
+
+                        <input type="number" name="height" required>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Fitness Goal</td>
+
+                    <td>
+
+                        <select name="goal">
+
+                            <option>Weight Loss</option>
+
+                            <option>Weight Gain</option>
+
+                            <option>Muscle Gain</option>
+
+                            <option>General Fitness</option>
+
+                            <option>Body Building</option>
+
+                        </select>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Workout Days</td>
+
+                    <td>
+
+                        <input type="number" name="workout" min="1" max="7" required>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Diet Preference</td>
+
+                    <td>
+
+                        <select name="diet">
+
+                            <option>Vegetarian</option>
+
+                            <option>Vegan</option>
+
+                            <option>Keto</option>
+
+                            <option>High Protein</option>
+
+                        </select>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Medical Condition</td>
+
+                    <td>
+
+                        <select name="medical">
+
+                            <option>None</option>
+
+                            <option>BP</option>
+
+                            <option>Diabetes</option>
+
+                            <option>Thyroid</option>
+
+                        </select>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td colspan="2" align="center">
+
+                        <input type="submit" value="Predict Membership">
+
+                    </td>
+
+                </tr>
+
+            </table>
+
+        </form>
+
+    </center>
+
+</body>
+
+</html>

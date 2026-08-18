@@ -1,0 +1,16 @@
+Age,Income,CreditScore,LoanStatus
+22,25000,550,Rejected
+25,30000,600,Rejected
+28,35000,650,Approved
+30,40000,700,Approved
+35,45000,750,Approved
+40,50000,800,Approved
+23,27000,580,Rejected
+27,33000,620,Approved
+32,42000,710,Approved
+45,55000,820,Approved
+20,22000,500,Rejected
+26,31000,610,Rejected
+38,48000,760,Approved
+29,36000,670,Approved
+24,28000,590,Rejected

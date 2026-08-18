@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Emotion Detector</title>
+</head>
+<body>
+
+    <h2>Enter Text</h2>
+
+    <form action="/predict" method="post">
+        <input type="text" name="text" required>
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if prediction %}
+        <h3>Emotion: {{ prediction }}</h3>
+
+        <h4>Suggested Videos:</h4>
+        <ul>
+            {% for video in videos %}
+                <li><a href="{{ video }}" target="_blank">{{ video }}</a></li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+
+</body>
+</html>
